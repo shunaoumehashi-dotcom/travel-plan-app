@@ -48,7 +48,7 @@ XAMPP コントロールパネルを開き、**「Apache」** と **「MySQL」*
 4. 左側に `travel_plan_db` が作成されていれば完了です。
 
 ### 4. 動作確認
-ブラウザで以下のURLにアクセスし、「旅プランナー」の画面が表示されるか確認します。
+ブラウザで以下のURLにアクセスし、「TRIPPY」の画面が表示されるか確認します。
 ```text
 http://localhost/TECH-BASE-A7/index.php
 

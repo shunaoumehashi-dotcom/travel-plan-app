@@ -57,5 +57,5 @@ XAMPP コントロールパネルを開き、**「Apache」** と **「MySQL」*
 ### 4. 動作確認
 ブラウザで以下のURLにアクセスし、「TRIPPY」の画面が表示されるか確認します。
 ```text
-http://localhost/TECH-BASE-A7/index.php
+http://localhost/travel-plan-app/index.php
 ```
